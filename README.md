@@ -1,4 +1,4 @@
-# Ala Fajraoui — Full-Stack Developer
+# Ala Fajraoui — Senior Full-Stack Developer
 
 **I build full-stack web & mobile applications, SaaS platforms and APIs — from database design to polished, user-focused interfaces.**
 
